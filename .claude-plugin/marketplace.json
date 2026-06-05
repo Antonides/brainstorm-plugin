@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "antonides-tools",
+  "owner": {
+    "name": "Antonides"
+  },
+  "description": "Claude Code plugins by Antonides.",
+  "plugins": [
+    {
+      "name": "brainstorm",
+      "source": "./plugins/brainstorm",
+      "description": "Visual side-by-side option picker with live previews (grid + fullscreen).",
+      "category": "productivity",
+      "keywords": ["ui", "design", "picker", "preview"]
+    }
+  ]
+}

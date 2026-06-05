@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "brainstorm",
+  "displayName": "Brainstorm",
+  "version": "1.0.0",
+  "description": "Visual side-by-side option picker. Claude generates options with live HTML/CSS previews, pros/cons and a recommendation; a local zero-dependency server renders them in your browser (grid or fullscreen) and streams your pick back to Claude.",
+  "author": {
+    "name": "Antonides"
+  },
+  "homepage": "https://github.com/Antonides/brainstorm-plugin",
+  "repository": "https://github.com/Antonides/brainstorm-plugin",
+  "license": "MIT",
+  "keywords": ["ui", "design", "picker", "brainstorm", "preview", "decision"]
+}
